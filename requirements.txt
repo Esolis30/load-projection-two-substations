@@ -1,0 +1,9 @@
+numpy>=1.26
+pandas>=2.2
+openpyxl>=3.1
+matplotlib>=3.8
+holidays>=0.50
+python-dateutil>=2.8
+tensorflow>=2.16   # includes Keras 3; on Windows it uses the CPU (pip install tensorflow)
+statsmodels>=0.14
+scipy
