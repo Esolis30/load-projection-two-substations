@@ -1,0 +1,13 @@
+# Data are not public (provided by the utility under confidentiality)
+datos/
+salidas/
+resultados_congelados/
+sitio_local.py
+**/sitio_local.py
+privado*/
+*.keras
+*.weights.h5
+*.csv
+*.xlsx
+__pycache__/
+.ipynb_checkpoints/
